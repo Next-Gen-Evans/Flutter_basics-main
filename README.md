@@ -297,4 +297,5 @@ Ready to dive in? Start with:
 ⭐ **Star this repository** if you find it helpful!
 🍴 **Fork it** to customize for your learning journey!
 📢 **Share it** with friends who want to learn Flutter!
+---
 EVANS MUTHARIMI
