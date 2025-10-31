@@ -70,7 +70,7 @@ flutter doctor
 ### 3. Clone This Repository
 
 ```bash
-git clone https://github.com/DevJude254/Flutter_basics.git
+git clone https://github.com/Next-Gen-Evans/Flutter_basics.git
 cd flutter-basics
 ```
 
@@ -274,7 +274,7 @@ We welcome contributions! Here's how you can help:
 ## 🐛 Issues & Support
 
 Found a bug or have a question?
-1. Check existing [Issues](https://github.com/DevJude254/Flutter-basics/issues)
+1. Check existing [Issues](https://github.com/Next-Gen-Evans/Flutter-basics/issues)
 2. Create a new issue with:
    - Clear description
    - Steps to reproduce
@@ -297,5 +297,4 @@ Ready to dive in? Start with:
 ⭐ **Star this repository** if you find it helpful!
 🍴 **Fork it** to customize for your learning journey!
 📢 **Share it** with friends who want to learn Flutter!
-
-*Made with ❤️ by Jude for the Flutter community*
+EVANS MUTHARIMI
